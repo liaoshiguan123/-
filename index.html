@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EINSEO AI-synced male massager with app control, multi-mode thrusting, rotation, vibration, and a hands-free suction base.">
+  <meta name="theme-color" content="#171817">
+  <title>EINSEO | AI-Synced Male Massager</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body class="locked">
+  <div class="age-gate" id="ageGate" role="dialog" aria-modal="true" aria-labelledby="ageTitle">
+    <div class="age-panel">
+      <span class="brand-mark" aria-hidden="true">E</span>
+      <p class="eyebrow">WELCOME TO EINSEO</p>
+      <h1 id="ageTitle">Adults only</h1>
+      <p>This website contains information about adult wellness products. By entering, you confirm that you are of legal age in your location.</p>
+      <div class="age-actions">
+        <button class="button button-dark" id="confirmAge">I am of legal age</button>
+        <button class="text-button" id="leaveSite">Leave this site</button>
+      </div>
+      <small>Your age confirmation is stored only on this device.</small>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="EINSEO home">
+      <span class="brand-mark">E</span><span>EINSEO</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#benefits">Features</a>
+      <a href="#care">How it works</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="button button-small" href="https://www.amazon.com/dp/B0FGD2WB4J" target="_blank" rel="noopener noreferrer">Shop on Amazon <i data-lucide="arrow-up-right"></i></a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <img class="hero-image" src="assets/product-hero.jpg" alt="EINSEO AI-synced male massager with mobile app" fetchpriority="high">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">AI-SYNC SMART EXPERIENCE</p>
+        <h1>Own the rhythm.<br>Unlock more.</h1>
+        <p class="hero-copy">AI-powered app control brings thrusting, rotation, and vibration together in one responsive experience built around your pace.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="https://www.amazon.com/dp/B0FGD2WB4J" target="_blank" rel="noopener noreferrer">Buy now on Amazon <i data-lucide="arrow-up-right"></i></a>
+          <a class="link-arrow" href="#benefits">Explore features <i data-lucide="arrow-down"></i></a>
+        </div>
+      </div>
+      <div class="hero-note"><i data-lucide="smartphone"></i><span>Smart app control<br><strong>Multiple modes · Custom patterns · Live sync</strong></span></div>
+    </section>
+
+    <section class="trust-strip" aria-label="Product highlights">
+      <div><i data-lucide="move-vertical"></i><span><strong>7 power levels</strong>Synced thrusting and rotation</span></div>
+      <div><i data-lucide="rotate-3d"></i><span><strong>360° stimulation</strong>Textured 3D sleeve</span></div>
+      <div><i data-lucide="smartphone"></i><span><strong>Smart app</strong>Interactive multi-scene control</span></div>
+    </section>
+
+    <section class="intro" id="benefits">
+      <div class="section-heading">
+        <p class="eyebrow">CORE TECHNOLOGY</p>
+        <h2>More ways to make every session feel different</h2>
+      </div>
+      <p class="section-lead">Switch from onboard controls to the smart app, then combine thrusting, rotation, and independent vibration to create a rhythm that is entirely yours.</p>
+      <div class="feature-grid">
+        <article><span>01</span><i data-lucide="move-vertical"></i><h3>7-level thrust & rotation</h3><p>Coordinated internal motion with multiple intensity levels for a pace that fits the moment.</p></article>
+        <article><span>02</span><i data-lucide="vibrate"></i><h3>Dual vibration</h3><p>Independent vibration targets the most responsive area while the textured 3D sleeve adds full-contact stimulation.</p></article>
+        <article><span>03</span><i data-lucide="radio-tower"></i><h3>AI app sync</h3><p>Explore recommended, DIY, sound, video, and game modes, with responsive control from your phone.</p></article>
+      </div>
+    </section>
+
+    <section class="product-gallery" id="gallery">
+      <div class="gallery-heading"><div><p class="eyebrow">EXPLORE THE DETAILS</p><h2>Every upgrade, up close</h2></div><p>Select a feature to explore the details</p></div>
+      <div class="showcase-stage">
+        <div class="showcase-word" aria-hidden="true">EINSEO</div>
+        <div class="showcase-rail" aria-label="Select a product feature image">
+          <button class="showcase-thumb active" data-src="assets/product-hero.jpg" data-label="AI app control" aria-label="Show AI app control"><img src="assets/product-hero.jpg" alt="AI app control"></button>
+          <button class="showcase-thumb" data-src="assets/thrust-rotate.jpg" data-label="7-level thrust & rotation" aria-label="Show thrust and rotation"><img src="assets/thrust-rotate.jpg" alt="7-level thrust and rotation"></button>
+          <button class="showcase-thumb" data-src="assets/suction-base.jpg" data-label="Powerful suction base" aria-label="Show suction base"><img src="assets/suction-base.jpg" alt="Powerful suction base"></button>
+          <button class="showcase-thumb" data-src="assets/dual-vibration.jpg" data-label="Independent dual vibration" aria-label="Show dual vibration"><img src="assets/dual-vibration.jpg" alt="Independent dual vibration"></button>
+          <button class="showcase-thumb" data-src="assets/burst-mode.jpg" data-label="One-touch burst mode" aria-label="Show burst mode"><img src="assets/burst-mode.jpg" alt="One-touch burst mode"></button>
+        </div>
+        <img class="showcase-main" src="assets/product-hero.jpg" alt="EINSEO AI app control" loading="lazy">
+        <span class="showcase-tag tag-one"><i data-lucide="plus"></i>Multi-mode app control</span>
+        <span class="showcase-tag tag-two"><i data-lucide="plus"></i>7 selectable power levels</span>
+        <span class="showcase-tag tag-three"><i data-lucide="plus"></i>360° textured contact</span>
+        <span class="showcase-tag tag-four"><i data-lucide="plus"></i>Powerful suction base</span>
+        <div class="showcase-meta"><span>AI-SYNC</span><strong id="showcaseLabel">AI app control</strong></div>
+        <button class="showcase-open" data-image="assets/product-hero.jpg" aria-label="Enlarge current product image"><i data-lucide="maximize-2"></i></button>
+      </div>
+
+      <div class="tech-poster">
+        <div class="poster-copy"><p class="eyebrow">DUAL MOTION SYSTEM</p><h3>Deep thrusting.<br><span>Full 360° rotation.</span><br>Perfectly synced.</h3><p>Multiple motion systems work as one to create a continuous, responsive rhythm instead of a simple stack of features.</p><a href="https://www.amazon.com/dp/B0FGD2WB4J" target="_blank" rel="noopener noreferrer" aria-label="View product on Amazon"><i data-lucide="arrow-up-right"></i></a></div>
+        <img src="assets/dual-sleeve.jpg" alt="EINSEO dual-sleeve thrusting and rotating system" loading="lazy">
+        <span class="poster-index">02 / TECHNOLOGY</span>
+      </div>
+    </section>
+
+    <section class="care" id="care">
+      <div class="care-image-wrap">
+        <img src="assets/controls-texture.jpg" alt="EINSEO LED display, controls, and textured 3D sleeve" loading="lazy">
+        <span class="image-label">LED DISPLAY · 3D SLEEVE</span>
+      </div>
+      <div class="care-content">
+        <p class="eyebrow">BUILT FOR EASY CONTROL</p>
+        <h2>Clear controls. Effortless play.</h2>
+        <div class="care-list">
+          <div><span>01</span><p><strong>On-device control</strong>The LED display and dedicated buttons let you switch vibration, burst, thrusting, and rotation modes in seconds.</p></div>
+          <div><span>02</span><p><strong>Smart app control</strong>Connect the app to explore recommended patterns, build a custom rhythm, or sync with interactive modes.</p></div>
+          <div><span>03</span><p><strong>Simple care</strong>Clean the removable sleeve according to the included instructions, let it dry fully, and store it in a cool, dry place.</p></div>
+        </div>
+        <a class="button button-dark" href="https://www.amazon.com/dp/B0FGD2WB4J" target="_blank" rel="noopener noreferrer">See full details on Amazon <i data-lucide="arrow-up-right"></i></a>
+      </div>
+    </section>
+
+    <section class="quote-band">
+      <i data-lucide="heart"></i>
+      <blockquote>“Power, rhythm, and smart control, defined by you.”</blockquote>
+      <p>EINSEO · AI-SYNC EXPERIENCE</p>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="section-heading"><p class="eyebrow">FAQ</p><h2>What to know before you buy</h2></div>
+      <div class="accordion">
+        <details><summary>Where can I buy this product?<i data-lucide="plus"></i></summary><p>Use any “Shop on Amazon” button to open the official Amazon listing for ASIN B0FGD2WB4J and complete your purchase.</p></details>
+        <details><summary>Who handles shipping and returns?<i data-lucide="plus"></i></summary><p>Orders, delivery, payment, and return policies are handled through Amazon and may vary by location. Check the listing and checkout page for current terms.</p></details>
+        <details><summary>How do I know whether it is right for me?<i data-lucide="plus"></i></summary><p>Review the dimensions, materials, directions, and safety information on the Amazon listing before purchase. Consult a healthcare professional if you have health-related concerns.</p></details>
+        <details><summary>Does this website store my browsing information?<i data-lucide="plus"></i></summary><p>This page stores only your age-confirmation status in your browser. It does not require an account or collect payment information.</p></details>
+      </div>
+    </section>
+
+    <section class="closing">
+      <div><p class="eyebrow">YOUR MOMENT</p><h2>Make it yours.</h2></div>
+      <a class="button button-light" href="https://www.amazon.com/dp/B0FGD2WB4J" target="_blank" rel="noopener noreferrer">Buy now on Amazon <i data-lucide="arrow-up-right"></i></a>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#top"><span class="brand-mark">E</span><span>EINSEO</span></a><p>Adult wellness product · Adults only</p><p>© 2026 EINSEO. Product details and transaction policies are subject to the Amazon listing.</p></footer>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Product image preview" aria-hidden="true"><button class="lightbox-close" aria-label="Close image preview"><i data-lucide="x"></i></button><img src="" alt="Enlarged product view"></div>
+  <a class="mobile-buy" href="https://www.amazon.com/dp/B0FGD2WB4J" target="_blank" rel="noopener noreferrer"><span>Buy now on Amazon</span><i data-lucide="arrow-up-right"></i></a>
+</body>
+</html>
